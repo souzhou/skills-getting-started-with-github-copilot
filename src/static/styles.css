@@ -63,6 +63,7 @@ section h3 {
   border: 1px solid #ddd;
   border-radius: 5px;
   background-color: #f9f9f9;
+  box-shadow: 0 2px 6px rgba(26, 35, 126, 0.06);
 }
 
 .activity-card h4 {
@@ -72,6 +73,71 @@ section h3 {
 
 .activity-card p {
   margin-bottom: 8px;
+}
+
+.participants-section {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-left: 3px solid #3949ab;
+  border-radius: 0 5px 5px 0;
+  background-color: #eef0fb;
+}
+
+.participants-section h5 {
+  margin-bottom: 6px;
+  color: #1a237e;
+  font-size: 0.95rem;
+}
+
+.participants-list {
+  padding-left: 0;
+  color: #444;
+  overflow-wrap: anywhere;
+  list-style: none;
+}
+
+.participant-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.participants-list li + li {
+  margin-top: 3px;
+}
+
+.participants-list .empty-participants {
+  color: #666;
+  font-style: italic;
+  list-style: none;
+}
+
+.remove-participant {
+  flex: 0 0 auto;
+  padding: 5px;
+  background: transparent;
+  color: #a3212a;
+  line-height: 0;
+}
+
+.remove-participant:hover {
+  background: #fce8e8;
+}
+
+.remove-participant:focus-visible {
+  outline: 2px solid #a3212a;
+  outline-offset: 2px;
+}
+
+.remove-participant svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
 }
 
 .form-group {
